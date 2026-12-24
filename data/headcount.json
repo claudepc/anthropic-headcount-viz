@@ -1,0 +1,118 @@
+{
+  "dataset": "anthropic_headcount_over_time",
+  "unit": "full-time employees worldwide (excluding contractors)",
+  "as_of": "2026-12-24",
+  "observations": [
+    {
+      "date": "2021-01-15",
+      "label": "Jan 2021",
+      "employees": 7,
+      "approx": false,
+      "provenance": "Press / exec",
+      "is_sec": false,
+      "source": "TIME (May 2024): 7 co-founders at launch",
+      "url": "https://futuresearch.ai/fact-sheets/anthropic/"
+    },
+    {
+      "date": "2022-07-15",
+      "label": "Summer 2022",
+      "employees": 50,
+      "approx": true,
+      "provenance": "Press / exec",
+      "is_sec": false,
+      "source": "TIME (May 2024): roughly 50 employees",
+      "url": "https://futuresearch.ai/fact-sheets/anthropic/"
+    },
+    {
+      "date": "2023-07-15",
+      "label": "Jul 2023",
+      "employees": 160,
+      "approx": true,
+      "provenance": "Press / exec",
+      "is_sec": false,
+      "source": "New York Times (Jul 2023): ~160 employees",
+      "url": "https://stockanalysis.com/stocks/ant/employees/"
+    },
+    {
+      "date": "2024-05-30",
+      "label": "May 2024",
+      "employees": 500,
+      "approx": true,
+      "provenance": "Press / exec",
+      "is_sec": false,
+      "source": "TIME (May 30, 2024): more than 500 employees",
+      "url": "https://stockanalysis.com/stocks/ant/employees/"
+    },
+    {
+      "date": "2024-12-31",
+      "label": "Dec 31, 2024",
+      "employees": 940,
+      "approx": false,
+      "provenance": "SEC S-1",
+      "is_sec": true,
+      "source": "SEC Form S-1 (Oct 26, 2026, p. 56 & p. 182): ~940 employees",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+    },
+    {
+      "date": "2025-05-15",
+      "label": "May 2025",
+      "employees": 1300,
+      "approx": true,
+      "provenance": "Press / exec",
+      "is_sec": false,
+      "source": "Wired (May 2025): ~1,300 employees",
+      "url": "https://mangothrive.com/anthropic-employees/"
+    },
+    {
+      "date": "2025-09-30",
+      "label": "Sep 30, 2025",
+      "employees": 1963,
+      "approx": true,
+      "provenance": "SEC S-1 implied",
+      "is_sec": true,
+      "derivation": "5300 / (1 + 1.70) = 1962.96, rounded to 1963 from S-1 disclosure of ~170% YoY growth to ~5,300 on Sep 30, 2026",
+      "source": "SEC Form S-1: +170% YoY to 5,300 on Sep 30, 2026 (5,300 / 2.70)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+    },
+    {
+      "date": "2025-12-04",
+      "label": "Dec 2025",
+      "employees": 2300,
+      "approx": true,
+      "provenance": "Press / exec",
+      "is_sec": false,
+      "source": "Fortune (Dec 4, 2025): about 2,300 employees",
+      "url": "https://fortune.com/2025/12/04/how-anthropic-grew-what-the-183-billion-giant-faces-next/"
+    },
+    {
+      "date": "2026-01-30",
+      "label": "Jan 30, 2026",
+      "employees": 2500,
+      "approx": true,
+      "provenance": "Press / exec",
+      "is_sec": false,
+      "source": "SF Chronicle / Anthropic spokesperson (Jan 30, 2026): over 2,500",
+      "url": "https://finance.yahoo.com/news/anthropic-grabs-111m-office-downtown-005756524.html"
+    },
+    {
+      "date": "2026-09-30",
+      "label": "Sep 30, 2026",
+      "employees": 5300,
+      "approx": false,
+      "provenance": "SEC S-1 / 424B4",
+      "is_sec": true,
+      "source": "SEC Form S-1 / 424B4 (Oct-Nov 2026): ~5,300 employees worldwide",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "Dec 2026",
+      "employees": 6000,
+      "approx": true,
+      "provenance": "Press / exec",
+      "is_sec": false,
+      "source": "Daniela Amodei (The Atlantic, Dec 2026): 'almost 6,000 employees'",
+      "url": "https://futuresearch.ai/fact-sheets/anthropic/"
+    }
+  ]
+}

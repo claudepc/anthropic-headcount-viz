@@ -1,0 +1,124 @@
+{
+  "dataset": "anthropic_incremental_headcount_per_billion_revenue",
+  "formula": "delta_headcount / delta_revenue_usd_billions",
+  "as_of": "2026-12-24",
+  "bases": {
+    "runrate": {
+      "name": "Run-Rate Revenue (ARR-equivalent)",
+      "definition": "Anthropic S-1 definition: trailing 28-day consumption fees x 13 plus monthly subscription fees x 12",
+      "sec_span_benchmark": {
+        "period": "Dec 31, 2024 -> Sep 30, 2026",
+        "hc_start": 940,
+        "hc_end": 5300,
+        "rev_start_b": 1.0,
+        "rev_end_b": 71.0
+      },
+      "intervals": [
+        {
+          "label": "Founding -> Dec '24",
+          "hc_start": 0,
+          "hc_end": 940,
+          "rev_start_b": 0.0,
+          "rev_end_b": 1.0,
+          "sources": "SEC S-1 (940 HC); Anthropic Series F ($1B start-2025 ARR)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+        },
+        {
+          "label": "Dec '24 -> May '25",
+          "hc_start": 940,
+          "hc_end": 1300,
+          "rev_start_b": 1.0,
+          "rev_end_b": 3.0,
+          "sources": "SEC S-1 -> Wired (1,300 HC); Reuters May 30, 2025 ($3B ARR)",
+          "url": "https://www.reuters.com/business/anthropic-hits-3-billion-annualized-revenue-business-demand-ai-2025-05-30/"
+        },
+        {
+          "label": "May '25 -> Dec '25",
+          "hc_start": 1300,
+          "hc_end": 2300,
+          "rev_start_b": 3.0,
+          "rev_end_b": 9.0,
+          "sources": "Wired -> Fortune (2,300 HC); Anthropic / AFP ($9B end-2025 ARR)",
+          "url": "https://fortune.com/2025/12/04/how-anthropic-grew-what-the-183-billion-giant-faces-next/"
+        },
+        {
+          "label": "Dec '25 -> Feb '26",
+          "hc_start": 2300,
+          "hc_end": 2500,
+          "rev_start_b": 9.0,
+          "rev_end_b": 14.0,
+          "sources": "Fortune -> SF Chronicle (2,500+ HC); Series G Feb 12, 2026 ($14B ARR)",
+          "url": "https://futuresearch.ai/fact-sheets/anthropic/"
+        },
+        {
+          "label": "Feb '26 -> Sep '26",
+          "hc_start": 2500,
+          "hc_end": 5300,
+          "rev_start_b": 14.0,
+          "rev_end_b": 71.0,
+          "sources": "SF Chronicle -> SEC 424B4 (5,300 HC & ~$71B Sep 30 run-rate)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+        }
+      ]
+    },
+    "gaap": {
+      "name": "GAAP Annualized Quarterly Revenue (Q x 4)",
+      "definition": "Quarterly GAAP revenue from SEC Form S-1 / 424B4 multiplied by 4",
+      "quarterly_gaap_usd_m": {
+        "Q4_2024": 197,
+        "Q1_2025": 376,
+        "Q2_2025": 787,
+        "Q3_2025": 1382,
+        "Q4_2025": 2040,
+        "Q1_2026": 4731,
+        "Q2_2026": 11555,
+        "Q3_2026": 16956
+      },
+      "sec_span_benchmark": {
+        "period": "Q4 2024 -> Q3 2026",
+        "hc_start": 940,
+        "hc_end": 5300,
+        "rev_start_b": 0.788,
+        "rev_end_b": 67.824
+      },
+      "intervals": [
+        {
+          "label": "Founding -> Q4 '24",
+          "hc_start": 0,
+          "hc_end": 940,
+          "rev_start_b": 0.0,
+          "rev_end_b": 0.788,
+          "sources": "SEC S-1: 940 HC (Dec 31, 2024) & Q4 2024 GAAP $197M (x4)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+        },
+        {
+          "label": "Q4 '24 -> Q3 '25",
+          "hc_start": 940,
+          "hc_end": 1963,
+          "rev_start_b": 0.788,
+          "rev_end_b": 5.528,
+          "sources": "SEC S-1: ~1,963 HC implied (+170% YoY) & Q3 2025 GAAP $1,382M (x4)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+        },
+        {
+          "label": "Q3 '25 -> Q4 '25",
+          "hc_start": 1963,
+          "hc_end": 2300,
+          "rev_start_b": 5.528,
+          "rev_end_b": 8.160,
+          "sources": "S-1 implied -> Fortune (2,300 HC); S-1 Q4 2025 GAAP $2,040M (x4)",
+          "url": "https://fortune.com/2025/12/04/how-anthropic-grew-what-the-183-billion-giant-faces-next/"
+        },
+        {
+          "label": "Q4 '25 -> Q3 '26",
+          "hc_start": 2300,
+          "hc_end": 5300,
+          "rev_start_b": 8.160,
+          "rev_end_b": 67.824,
+          "sources": "Fortune -> SEC 424B4 (5,300 HC) & Q3 2026 GAAP $16,956M (x4)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+        }
+      ]
+    }
+  }
+}
