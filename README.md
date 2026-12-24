@@ -1,5 +1,7 @@
 # Anthropic Headcount & Revenue Scaling Efficiency (2021–2026)
 
+**Live dashboard (Vercel via Stripe Projects):** https://anthropic-headcount-viz.vercel.app
+
 Interactive static dashboard tracking:
 
 1. **Anthropic global headcount over time** (Jan 2021 – Dec 2026), distinguishing SEC Form S-1 / 424B4 anchors from executive and press disclosures.

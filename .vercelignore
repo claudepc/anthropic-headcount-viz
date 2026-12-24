@@ -1,0 +1,13 @@
+.env
+.env.*
+.projects
+.agents
+.claude
+.cursor
+.cursorignore
+.git
+AGENTS.md
+CLAUDE.md
+__pycache__
+*.pyc
+*.log
